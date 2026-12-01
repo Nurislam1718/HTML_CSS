@@ -1,0 +1,96 @@
+.parent {
+	display: flex;
+	width: 500px;
+	height: 200px;
+	border: 1px solid red;
+}
+.child {
+	height: 50px;
+	border: 1px solid green;
+}
+.elem1 {
+	width: 200px;
+	flex-grow: 3;
+}
+.elem2 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem3 {
+	width: 100px;
+	flex-grow: 1;
+}
+
+.parent1 {
+	display: flex;
+	width: 700px;
+	height: 200px;
+	border: 1px solid red;
+	background-color: brown;
+}
+.child1 {
+	height: 50px;
+	border: 1px solid rgb(0, 255, 251);
+}
+.elem4 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem5 {
+	width: 100px;
+	flex-grow: 2;
+}
+.elem6 {
+	width: 200px;
+	flex-grow: 3;
+}
+
+.parent2 {
+	display: flex;
+	width: 500px;
+	height: 200px;
+	border: 1px solid rgb(195, 255, 0);
+}
+.child2 {
+	height: 50px;
+	border: 1px solid rgb(255, 12, 239);
+}
+.elem7 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem8 {
+	width: 100px;
+	flex-grow: 1;
+}
+.elem9 {
+	width: 100px;
+	flex-grow: 1;
+}
+
+.parent3 {
+	display: flex;
+	width: 1000px;
+	height: 200px;
+	border: 1px solid rgb(225, 255, 0);
+}
+.child3 {
+	height: 50px;
+	border: 1px solid rgb(12, 255, 12);
+}
+.elem10 {
+	width: 200px;
+	flex-grow: 1;
+}
+.elem11 {
+	width: 100px;
+	flex-grow: 2;
+}
+.elem12 {
+	width: 100px;
+	flex-grow: 4;
+}
+.elem13 {
+	width: 100px;
+	flex-grow: 3;
+}
